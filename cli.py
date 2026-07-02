@@ -11,7 +11,7 @@ F = ["b16", "b32", "b64", "b85", "z85", "b32hex"]
 def main():
     try:
         if len(sys.argv) < 4:
-            print("usage:\nbed en b16 hello word")
+            print(f"usage:\n{sys.argv[0]} en b16 hello word")
         else:
             mtden = {
                     "b16": base64.b16encode,
