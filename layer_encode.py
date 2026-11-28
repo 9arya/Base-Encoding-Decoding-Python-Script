@@ -36,6 +36,8 @@ def main():
             elif sys.argv[1] == "dec" or sys.argv[1]=="decode" or sys.argv[1]=="2":
                 hasil = (base64.b64decode(base64.b32decode(base64.b16decode(pesan)))).decode()
                 print(hasil)
+            else:
+                print("pilih encode atau decode")
     except (EOFError, KeyboardInterrupt):
         return
     except (binascii.Error, ValueError):
